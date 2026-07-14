@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ZYANIX — Video Editor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ── CURSOR GLOW ── -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ── NAV ── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <img src="logo.png" alt="ZYANIX" class="logo-img"/>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#reel">Reel</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="contact.html" class="nav-cta">Let's Talk</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-noise"></div>
+      <div class="grid-lines"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">Available for work ✦</div>
+      <h1 class="hero-title">
+        Crafting Stories<br/>
+        <span class="gradient-text">Frame by Frame</span>
+      </h1>
+      <p class="hero-sub">Video Editor &amp; Motion Designer with 5+ years of experience turning raw footage into cinematic experiences.</p>
+      <div class="hero-btns">
+        <a href="#work" class="btn-primary">View My Work</a>
+        <a href="contact.html" class="btn-outline">Hire Me</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">120+</span><span class="stat-label">Projects Done</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-num">5+</span><span class="stat-label">Years Experience</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-num">98%</span><span class="stat-label">Client Satisfaction</span></div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ── SHOWREEL ── -->
+  <section class="reel-section" id="reel">
+    <div class="section-tag">SHOWREEL</div>
+    <h2 class="section-title">Featured <span class="gradient-text">Reel</span></h2>
+    <p class="section-sub">A glimpse into recent work across commercial, narrative, and social media.</p>
+    <div class="reel-player" id="reelPlayer">
+      <video
+        id="reelVideo"
+        src="video/1.mp4"
+        autoplay
+        muted
+        loop
+        playsinline
+        class="reel-video"
+      ></video>
+      <div class="reel-overlay">
+        <button class="reel-mute-btn" id="reelMuteBtn" aria-label="Toggle mute">
+          <svg class="icon-muted" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+          <svg class="icon-unmuted" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+        </button>
+        <div class="reel-progress-wrap">
+          <div class="reel-progress-bar" id="reelProgressBar"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── WORK / VIDEO GRID ── -->
+  <section class="work-section" id="work">
+    <div class="section-tag">PORTFOLIO</div>
+    <h2 class="section-title">Selected <span class="gradient-text">Work</span></h2>
+    <p class="section-sub">Eight projects spanning brands, short films, music videos, and social content.</p>
+
+    <div class="video-grid" id="videoGrid">
+      <!-- Cards injected by JS -->
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section class="skills-section" id="skills">
+    <div class="section-tag">EXPERTISE</div>
+    <h2 class="section-title">Tools &amp; <span class="gradient-text">Skills</span></h2>
+    <div class="skills-grid">
+
+      <div class="skill-card">
+        <div class="skill-logo" style="background:rgba(99,102,241,0.12)">
+          <!-- Premiere Pro -->
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="4" fill="#9999FF" fill-opacity="0.15"/><path d="M5 17V7h3.8c1 0 1.8.27 2.35.8.55.53.83 1.23.83 2.1 0 .9-.28 1.62-.85 2.16-.57.54-1.37.81-2.4.81H6.7V17H5zm1.7-5.56h1.9c.63 0 1.1-.16 1.42-.47.32-.32.48-.76.48-1.32 0-.55-.16-.98-.47-1.28-.32-.3-.8-.45-1.44-.45H6.7v3.52zM13.2 17V9.4h1.5l.13 1.1c.27-.4.6-.71 1-.93.4-.22.84-.33 1.33-.33.1 0 .2.01.3.02l-.04 1.58a2.6 2.6 0 00-.38-.03c-.52 0-.97.15-1.34.44-.37.3-.55.72-.55 1.27V17h-1.95z" fill="#9999FF"/></svg>
+        </div>
+        <div class="skill-body">
+          <h3>Premiere Pro</h3>
+          <div class="skill-meta"><span class="skill-years">5 yrs experience</span><span class="skill-pct">95%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-w="95"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-logo" style="background:rgba(147,112,219,0.12)">
+          <!-- After Effects -->
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="4" fill="#9B72CF" fill-opacity="0.15"/><path d="M3 17l3.9-10h1.8L12.6 17h-1.8l-.9-2.5H6.7L5.8 17H3zm4.2-4h2.4L8.4 9.2 7.2 13zm6.5 4V9.4H15l.1.9c.25-.35.56-.62.93-.81.37-.19.78-.28 1.22-.28 1 0 1.75.33 2.27 1 .52.66.78 1.6.78 2.8 0 1.24-.27 2.2-.8 2.87-.54.68-1.3 1.02-2.3 1.02-.4 0-.77-.08-1.1-.23a2.3 2.3 0 01-.83-.67V20H13.7v-3zm1.9-1.3c.56 0 .98-.2 1.27-.6.29-.4.43-.97.43-1.73 0-.74-.14-1.3-.42-1.67-.28-.38-.69-.57-1.23-.57-.47 0-.86.17-1.17.5-.31.34-.47.77-.47 1.3v1.2c0 .5.16.92.47 1.26.31.34.69.51 1.12.51z" fill="#9B72CF"/></svg>
+        </div>
+        <div class="skill-body">
+          <h3>After Effects</h3>
+          <div class="skill-meta"><span class="skill-years">4 yrs experience</span><span class="skill-pct">90%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-w="90"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-logo" style="background:rgba(255,100,80,0.1)">
+          <!-- DaVinci Resolve -->
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="4" fill="#FF6450" fill-opacity="0.12"/><circle cx="12" cy="12" r="5.5" stroke="#FF6450" stroke-width="1.5"/><circle cx="12" cy="12" r="2" fill="#FF6450"/></svg>
+        </div>
+        <div class="skill-body">
+          <h3>DaVinci Resolve</h3>
+          <div class="skill-meta"><span class="skill-years">3 yrs experience</span><span class="skill-pct">85%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-w="85"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-logo" style="background:rgba(6,182,212,0.1)">
+          <!-- Motion Graphics -->
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="4" fill="#06B6D4" fill-opacity="0.1"/><path d="M5 12h14M12 5l7 7-7 7" stroke="#06B6D4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="skill-body">
+          <h3>Motion Graphics</h3>
+          <div class="skill-meta"><span class="skill-years">4 yrs experience</span><span class="skill-pct">88%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-w="88"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-logo" style="background:rgba(251,146,60,0.1)">
+          <!-- Color Grading -->
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="4" fill="#FB923C" fill-opacity="0.1"/><circle cx="8" cy="12" r="3" fill="#FB923C" fill-opacity="0.6"/><circle cx="16" cy="12" r="3" fill="#FB923C" fill-opacity="0.6"/><circle cx="12" cy="8" r="3" fill="#FB923C"/></svg>
+        </div>
+        <div class="skill-body">
+          <h3>Color Grading</h3>
+          <div class="skill-meta"><span class="skill-years">5 yrs experience</span><span class="skill-pct">92%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-w="92"></div></div>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-logo" style="background:rgba(34,197,94,0.1)">
+          <!-- Audio Design -->
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="4" fill="#22C55E" fill-opacity="0.1"/><path d="M3 9v6M7 6v12M11 8v8M15 5v14M19 9v6" stroke="#22C55E" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </div>
+        <div class="skill-body">
+          <h3>Audio Design</h3>
+          <div class="skill-meta"><span class="skill-years">3 yrs experience</span><span class="skill-pct">80%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-w="80"></div></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section class="about-section" id="about">
+    <div class="about-inner">
+      <div class="about-left">
+        <div class="section-tag">ABOUT ME</div>
+        <h2 class="section-title">The Editor<br/><span class="gradient-text">Behind the Lens</span></h2>
+        <p>I'm Shubham Pathak, a passionate video editor and motion designer. I specialise in crafting compelling visual narratives — from high-energy commercials to intimate short films.</p>
+        <p>My approach combines technical precision with creative storytelling. Every cut, transition, and colour grade is intentional, serving the story and the emotion.</p>
+        <a href="contact.html" class="btn-primary" style="margin-top:2rem;display:inline-block;">Work With Me</a>
+      </div>
+      <div class="about-right">
+        <div class="about-card">
+          <div class="about-card-item"><span class="ac-num">120+</span><span class="ac-label">Projects Completed</span></div>
+          <div class="about-card-item"><span class="ac-num">40+</span><span class="ac-label">Brands Worked With</span></div>
+          <div class="about-card-item"><span class="ac-num">5+</span><span class="ac-label">Years in Industry</span></div>
+          <div class="about-card-item"><span class="ac-num">12</span><span class="ac-label">Awards Won</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA BANNER ── -->
+  <section class="cta-section">
+    <div class="cta-inner">
+      <h2>Ready to create something <span class="gradient-text">extraordinary?</span></h2>
+      <p>Let's bring your vision to life with cinematic quality editing.</p>
+      <a href="contact.html" class="btn-primary btn-large">Start a Project</a>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <a href="index.html" class="logo"><img src="logo.png" alt="ZYANIX" class="logo-img"/></a>
+      <p class="footer-copy">© 2026 Shubham Pathak / ZYANIX. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="contact.html">Contact</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── VIDEO LIGHTBOX ── -->
+  <div class="lightbox" id="lightbox">
+    <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+    <div class="lb-inner">
+      <video id="lbVideo" controls playsinline></video>
+      <button class="lb-mute" id="lbMute" aria-label="Toggle mute">
+        <svg class="icon-muted" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+        <svg class="icon-unmuted" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
